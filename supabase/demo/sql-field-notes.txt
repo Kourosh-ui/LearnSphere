@@ -1,0 +1,11 @@
+SQL Field Notes
+===============
+
+1. Start by identifying the grain of each table. What does a single row represent?
+2. Select only the columns that help answer your question.
+3. Add a WHERE clause to isolate the rows you want to reason about.
+4. Before joining, decide whether unmatched rows should survive.
+5. Verify that your results still have the grain you expected after the join.
+
+Practice: Return the ten most recent orders for a particular customer.
+Explain why ordering is needed before LIMIT can answer that question.
